@@ -11,6 +11,7 @@
    La más nueva va primero. No borrar entradas manualmente salvo error.
    ============================================================ */
 window.GP3NEWS = [
+ { fecha:"2026-12-04", tag:"Instagram", title:"¡Feliz cumpleaños, Fabián Améstica! 🎂🏁 Hoy celebramos al piloto número 22 de GP3 Exper…", text:"¡Feliz cumpleaños, Fabián Améstica! 🎂🏁 Hoy celebramos al piloto número 22 de GP3 Experto. Toda la familia del Campeonato Chileno de Velocidad te desea un gran día y muchas vuelta", imagen:"NOTICIAS-IG/DghqO75DVt5.jpg", ig:"DghqO75DVt5" },
  { fecha:"2026-12-03", tag:"Instagram", title:"Así se vivió San Juan. 🏁", text:"Así se vivió San Juan. 🏁 Fecha 4 del Campeonato Chileno de Velocidad 2026, del 4 al 6 de septiembre en el Autódromo de San Juan Villicum. ¿Estuviste ahí? Cuéntanos en los comentar", imagen:"NOTICIAS-IG/Dgfh3RXIYQL.jpg", ig:"Dgfh3RXIYQL" },
  { fecha:"2026-12-01", tag:"Instagram", title:"Así se vivió Toay. 🏁", text:"Así se vivió Toay. 🏁 Fecha 2 del Campeonato Argentino de Velocidad 2026, del 22 al 24 de mayo. ¿Estuviste ahí? Cuéntanos en los comentarios. #CAV #GP3Sports #AsíSeVivió2026 #Toay ", imagen:"NOTICIAS-IG/DgaYUOcFSbK.jpg", ig:"DgaYUOcFSbK" },
  { fecha:"2026-11-29", tag:"Instagram", title:"¡Feliz cumpleaños, Martin Scheib Kruger! 🎂🏁 Hoy celebramos al piloto número 77 de SBK …", text:"¡Feliz cumpleaños, Martin Scheib Kruger! 🎂🏁 Hoy celebramos al piloto número 77 de SBK Pro. Toda la familia del Campeonato Chileno de Velocidad te desea un gran día y muchas vuelt", imagen:"NOTICIAS-IG/DgUyQVKDYKa.jpg", ig:"DgUyQVKDYKa" },
