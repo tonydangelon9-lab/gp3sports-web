@@ -11,6 +11,7 @@
    La más nueva va primero. No borrar entradas manualmente salvo error.
    ============================================================ */
 window.GP3NEWS = [
+ { fecha:"2026-12-17", tag:"Instagram", title:"¡Feliz cumpleaños, Leonardo De Angelis! 🎂🏁 Hoy celebramos al piloto número 41 de SBK E…", text:"¡Feliz cumpleaños, Leonardo De Angelis! 🎂🏁 Hoy celebramos al piloto número 41 de SBK Experto. Toda la familia del Campeonato Argentino de Velocidad te desea un gran día y muchas ", imagen:"NOTICIAS-IG/DhDIjb2IEku.jpg", ig:"DhDIjb2IEku" },
  { fecha:"2026-12-15", tag:"Instagram", title:"Así se vivió Concordia. 🏁", text:"Así se vivió Concordia. 🏁 Fecha 4 del Campeonato Argentino de Velocidad 2026, del 7 al 9 de agosto. ¿Estuviste ahí? Cuéntanos en los comentarios. #CAV #GP3Sports #AsíSeVivió2026 #", imagen:"NOTICIAS-IG/Dg-bgelFXN4.jpg", ig:"Dg-bgelFXN4" },
  { fecha:"2026-12-15", tag:"Instagram", title:"¡Feliz cumpleaños, Facundo Romero! 🎂🏁 Hoy celebramos al piloto número 64 de GP3 Promoc…", text:"¡Feliz cumpleaños, Facundo Romero! 🎂🏁 Hoy celebramos al piloto número 64 de GP3 Promocional. Toda la familia del Campeonato Argentino de Velocidad te desea un gran día y muchas v", imagen:"NOTICIAS-IG/Dg9--JLkdir.jpg", ig:"Dg9--JLkdir" },
  { fecha:"2026-12-08", tag:"Instagram", title:"Así se vivió San Nicolás. 🏁", text:"Así se vivió San Nicolás. 🏁 Fecha 3 del Campeonato Argentino de Velocidad 2026, del 19 al 21 de junio. ¿Estuviste ahí? Cuéntanos en los comentarios. #CAV #GP3Sports #AsíSeVivió202", imagen:"NOTICIAS-IG/DgsZ5zJG3l6.jpg", ig:"DgsZ5zJG3l6" },
