@@ -118,7 +118,11 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .calc .estado.fin{background:rgba(159,180,208,.15);color:var(--muted)}
 .reglas a.calc{display:block;color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}
 .reglas a.calc:hover{border-color:var(--celeste);transform:translateY(-2px)}
-.reglas a.calc .fecha::after{content:" \2197";font-size:16px;color:var(--celeste)}
+.reglas a.calc .fecha::after{content:" \2197";content:" \2197" / "";font-size:16px;color:var(--celeste)}
+.reglas a.calc:focus-visible{outline:2px solid var(--celeste);outline-offset:2px}
+.navlinks .btn{white-space:nowrap}
+@media(max-width:1120px){.navlinks{gap:12px}}
+@media(max-width:980px){.navlinks{max-height:calc(100vh - 74px);overflow-y:auto}}
 .reglas .calc .estado.prov{background:rgba(255,200,60,.16);color:#ffc83c}
 .reglas .calc .estado{margin-top:0}
 .reglas-mas{text-align:center;margin-top:22px}
@@ -367,19 +371,19 @@ src="https://www.facebook.com/tr?id=785514300908437&ev=PageView&noscript=1"/></n
       <div class="rnd">Temporada 2027</div>
       <div class="fecha">Reglamento técnico CAV 2027</div>
       <div class="pais">Se está terminando junto con la CAMOD. Lo publicaremos aquí en cuanto esté aprobado.</div></div>
-    <a class="calc" href="https://camod.com.ar/gestor/uploads/technical_regulations/6a91670b3b2a4.pdf" target="_blank" rel="noopener">
+    <a class="calc" href="https://camod.com.ar/gestor/uploads/technical_regulations/6a91670b3b2a4.pdf" target="_blank" rel="noopener" aria-label="Reglamento técnico CAV 2026, PDF, abre en una pestaña nueva">
       <div class="rnd">Vigente · PDF</div>
       <div class="fecha">Reglamento técnico CAV 2026</div>
       <div class="pais">Consideraciones generales y reglamento técnico (versión 3).</div></a>
-    <a class="calc" href="https://camod.com.ar/gestor/uploads/technical_regulations/67ab936b8f84f.pdf" target="_blank" rel="noopener">
+    <a class="calc" href="https://camod.com.ar/gestor/uploads/technical_regulations/67ab936b8f84f.pdf" target="_blank" rel="noopener" aria-label="Especificación de combustibles, PDF, abre en una pestaña nueva">
       <div class="rnd">Vigente · PDF</div>
       <div class="fecha">Combustibles</div>
       <div class="pais">Especificación de combustibles CAMOD 2025.</div></a>
-    <a class="calc" href="https://camod.com.ar/gestor/uploads/general_regulations/69adc503c8d98_Requerimientos%20Licencias%20CAV%202026.pdf" target="_blank" rel="noopener">
+    <a class="calc" href="https://camod.com.ar/gestor/uploads/general_regulations/69adc503c8d98_Requerimientos%20Licencias%20CAV%202026.pdf" target="_blank" rel="noopener" aria-label="Requerimientos de licencias CAV 2026, PDF, abre en una pestaña nueva">
       <div class="rnd">Vigente · PDF</div>
       <div class="fecha">Licencias</div>
       <div class="pais">Requerimientos de licencias CAV 2026.</div></a>
-    <a class="calc" href="https://camod.com.ar/gestor/uploads/general_regulations/69c412c1048ee_2026_0_NORMATIVA%20CASCOS%20CAMOD.pdf" target="_blank" rel="noopener">
+    <a class="calc" href="https://camod.com.ar/gestor/uploads/general_regulations/69c412c1048ee_2026_0_NORMATIVA%20CASCOS%20CAMOD.pdf" target="_blank" rel="noopener" aria-label="Normativa de cascos CAMOD 2026, PDF, abre en una pestaña nueva">
       <div class="rnd">Vigente · PDF</div>
       <div class="fecha">Cascos</div>
       <div class="pais">Normativa de cascos CAMOD 2026.</div></a>

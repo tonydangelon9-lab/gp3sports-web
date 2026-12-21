@@ -46,7 +46,9 @@
     st.textContent =
       '#rkSeason{margin-bottom:14px}' +
       '#rkSeason .tab{font-size:15px;padding-left:22px;padding-right:22px}' +
-      '.rk27empty td{text-align:center;color:var(--muted);font-size:14px;padding:22px 14px;line-height:1.5}' +
+      '.rk27vacio{text-align:center;color:var(--muted);font-size:14px;line-height:1.5;margin:0 auto 14px;max-width:620px}' +
+      '#rkBody27 .rkscroll{overflow-x:auto;border-radius:14px}' +
+      '#rkSeason .tab,#rkTabs27 .tab,#calTabs .tab{min-height:40px}' +
       '[hidden]{display:none!important}';
     document.head.appendChild(st);
 
@@ -74,10 +76,12 @@
       var hf = FECHAS27.map(function (f) {
         return '<th class="f">F' + f.n + '<small>' + esc(f.lugar) + ' · ' + f.mes + '</small></th>';
       }).join('');
-      var rows;
+      var rows, vacio = '';
       if (!arr.length) {
-        rows = '<tr class="rk27empty"><td colspan="' + (FECHAS27.length + 4) + '">Todavía no hay resultados. ' +
-          'La temporada 2027 comienza en Buenos Aires, del 19 al 21 de marzo (calendario provisorio).</td></tr>';
+        vacio = '<p class="rk27vacio">Todavía no hay resultados. La temporada 2027 comienza en Buenos Aires, ' +
+          'del 19 al 21 de marzo (calendario provisorio).</p>';
+        rows = '<tr>' + new Array(FECHAS27.length + 4).join('<td class="f z"><span class="zv">–</span></td>') +
+          '<td class="f z"><span class="zv">–</span></td></tr>';
       } else {
         rows = arr.map(function (r) {
           var v = r.pf ? String(r.pf).split(',') : [];
@@ -87,11 +91,11 @@
             var z = (x === '-' || x === '0');
             return '<td class="f' + (z ? ' z' : '') + '">' + (z ? '<span class="zv">' + (x === '-' ? '–' : x) + '</span>' : esc(x)) + '</td>';
           }).join('');
-          return '<tr><td class="p">' + r.pos + '</td><td class="n">#' + esc(r.num) + '</td><td>' + esc(r.name) + '</td>' + cf +
-            '<td class="pt">' + r.pts + '</td></tr>';
+          return '<tr><td class="p">' + esc(r.pos) + '</td><td class="n">#' + esc(r.num) + '</td><td>' + esc(r.name) + '</td>' + cf +
+            '<td class="pt">' + esc(r.pts) + '</td></tr>';
         }).join('');
       }
-      body27.innerHTML = '<div class="rkscroll"><table class="rktable pf"><thead><tr><th>Pos</th><th>N°</th><th>Piloto</th>' + hf +
+      body27.innerHTML = vacio + '<div class="rkscroll"><table class="rktable pf"><thead><tr><th>Pos</th><th>N°</th><th>Piloto</th>' + hf +
         '<th style="text-align:right">Total</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
         '<p class="rknote">Fuente: resultados oficiales de la CAMOD.</p>';
     }
