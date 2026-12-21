@@ -12,9 +12,9 @@ gtag("config", "G-8DFEQXMMY4");
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CAV · Campeonato Argentino de Velocidad · GP3</title>
-<meta name="description" content="Campeonato Argentino de Velocidad (CAV) — GP3 Argentina. Calendario 2026, pilotos y ranking por categoría. SBK y GP3.">
+<meta name="description" content="Campeonato Argentino de Velocidad (CAV) — GP3 Argentina. Calendario 2027, pilotos, ranking por categoría y reglamentos. SBK, GP3 y Sportbike.">
 <meta property="og:title" content="CAV · Campeonato Argentino de Velocidad">
-<meta property="og:description" content="GP3 Argentina · Calendario, pilotos y ranking por categoría 2026.">
+<meta property="og:description" content="GP3 Argentina · Calendario, ranking por categoría y reglamentos 2027.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gp3sports.lat/cav.html">
 <meta property="og:image" content="https://gp3sports.vercel.app/gp3-logo.png">
@@ -116,6 +116,17 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .calc .estado{position:absolute;top:14px;right:14px;font-family:var(--disp);font-size:11px;letter-spacing:.1em;
   padding:3px 9px;border-radius:999px}
 .calc .estado.fin{background:rgba(159,180,208,.15);color:var(--muted)}
+.reglas a.calc{display:block;color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}
+.reglas a.calc:hover{border-color:var(--celeste);transform:translateY(-2px)}
+.reglas a.calc .fecha::after{content:" \2197";content:" \2197" / "";font-size:16px;color:var(--celeste)}
+.reglas a.calc:focus-visible{outline:2px solid var(--celeste);outline-offset:2px}
+.navlinks .btn{white-space:nowrap}
+@media(max-width:1120px){.navlinks{gap:12px}}
+@media(max-width:980px){.navlinks{max-height:calc(100vh - 74px);overflow-y:auto}}
+.reglas .calc .estado.prov{background:rgba(255,200,60,.16);color:#ffc83c}
+.reglas .calc .estado{margin-top:0}
+.reglas-mas{text-align:center;margin-top:22px}
+.reglas-mas a{color:var(--celeste);font-weight:700;text-decoration:none}
 .calc .estado.next{background:var(--grad);color:#fff;margin-top:0}
 
 /* ===== TABS (categorías) ===== */
@@ -288,11 +299,12 @@ src="https://www.facebook.com/tr?id=785514300908437&ev=PageView&noscript=1"/></n
     <a class="lnk" href="#inicio">Inicio</a>
     <a class="lnk" href="#calendario">Calendario</a>
     <a class="lnk" href="#pilotos">Pilotos</a>
-    <a class="lnk" href="#ranking">Ranking 2026</a>
+    <a class="lnk" href="#ranking">Ranking</a>
+    <a class="lnk" href="#reglamentos">Reglamentos</a>
     <a class="lnk" href="#noticias">Noticias</a>
     <a class="lnk" href="#media">Media</a>
     <a class="lnk" href="#sponsors">Sponsors</a>
-    <a class="btn" href="https://app.tickit.global/web/event/chile-x-argentina-termas-de-rio-hondo-2026-2026-10-09" target="_blank" rel="noopener"><span class="dot"></span>ENTRADAS</a>
+    <a class="btn" href="https://panel.gp3sports.lat/inscripcion.html" target="_blank" rel="noopener"><span class="dot"></span>PREINSCRIPCIÓN 2027</a>
   </div>
 </div></nav>
 
@@ -303,15 +315,15 @@ src="https://www.facebook.com/tr?id=785514300908437&ev=PageView&noscript=1"/></n
   <h1>Campeonato<br><span class="b">Argentino</span> de Velocidad</h1>
   <p class="sub">¿Estás listo para vivir la velocidad al límite?</p>
   <div class="facts">
-    <div class="fact"><b>7</b> Fechas</div>
+    <div class="fact"><b>8</b> Fechas</div>
     <div class="fact"><b>10</b> Categorías</div>
-    <div class="fact">Temporada <b>2026</b></div>
+    <div class="fact">Temporada <b>2027</b></div>
     <div class="fact">SBK · GP3 · Sportbike</div>
   </div>
   <div class="next">
-    <div class="nk">Temporada 2026 finalizada</div>
-    <div class="nv">¡Campeones definidos!</div>
-    <div class="nd">Gran Final · San Juan Villicum · 13 al 15 de Noviembre 2026</div>
+    <div class="nk">Próxima fecha · Temporada 2027</div>
+    <div class="nv">Fecha 1 · Buenos Aires</div>
+    <div class="nd">19 al 21 de marzo de 2027 · Calendario provisorio</div>
   </div>
 </div></header>
 
@@ -345,6 +357,38 @@ src="https://www.facebook.com/tr?id=785514300908437&ev=PageView&noscript=1"/></n
   </div>
   <div class="tabs" id="rkTabs"></div>
   <div class="rk" id="rkBody"></div>
+</div></section>
+
+<!-- ===== REGLAMENTOS ===== -->
+<section class="sec alt view" id="reglamentos"><div class="wrap">
+  <div class="sechead">
+    <div class="k">CAV · CAMOD</div>
+    <h2>Reglamentos</h2>
+    <p>Reglamentos oficiales del Campeonato Argentino de Velocidad, publicados por la CAMOD.</p>
+  </div>
+  <div class="cal reglas">
+    <div class="calc"><span class="estado prov">En preparación</span>
+      <div class="rnd">Temporada 2027</div>
+      <div class="fecha">Reglamento técnico CAV 2027</div>
+      <div class="pais">Se está terminando junto con la CAMOD. Lo publicaremos aquí en cuanto esté aprobado.</div></div>
+    <a class="calc" href="https://camod.com.ar/gestor/uploads/technical_regulations/6a91670b3b2a4.pdf" target="_blank" rel="noopener" aria-label="Reglamento técnico CAV 2026, PDF, abre en una pestaña nueva">
+      <div class="rnd">Vigente · PDF</div>
+      <div class="fecha">Reglamento técnico CAV 2026</div>
+      <div class="pais">Consideraciones generales y reglamento técnico (versión 3).</div></a>
+    <a class="calc" href="https://camod.com.ar/gestor/uploads/technical_regulations/67ab936b8f84f.pdf" target="_blank" rel="noopener" aria-label="Especificación de combustibles, PDF, abre en una pestaña nueva">
+      <div class="rnd">Vigente · PDF</div>
+      <div class="fecha">Combustibles</div>
+      <div class="pais">Especificación de combustibles CAMOD 2025.</div></a>
+    <a class="calc" href="https://camod.com.ar/gestor/uploads/general_regulations/69adc503c8d98_Requerimientos%20Licencias%20CAV%202026.pdf" target="_blank" rel="noopener" aria-label="Requerimientos de licencias CAV 2026, PDF, abre en una pestaña nueva">
+      <div class="rnd">Vigente · PDF</div>
+      <div class="fecha">Licencias</div>
+      <div class="pais">Requerimientos de licencias CAV 2026.</div></a>
+    <a class="calc" href="https://camod.com.ar/gestor/uploads/general_regulations/69c412c1048ee_2026_0_NORMATIVA%20CASCOS%20CAMOD.pdf" target="_blank" rel="noopener" aria-label="Normativa de cascos CAMOD 2026, PDF, abre en una pestaña nueva">
+      <div class="rnd">Vigente · PDF</div>
+      <div class="fecha">Cascos</div>
+      <div class="pais">Normativa de cascos CAMOD 2026.</div></a>
+  </div>
+  <p class="reglas-mas"><a href="https://camod.com.ar/annexes.php?tipo=CAV" target="_blank" rel="noopener">Ver todos los reglamentos en camod.com.ar &rarr;</a></p>
 </div></section>
 
 <!-- ===== NOTICIAS ===== -->
@@ -396,7 +440,7 @@ src="https://www.facebook.com/tr?id=785514300908437&ev=PageView&noscript=1"/></n
   <a href="#inicio" class="gp3logo"><img class="brandlogo" src="https://gp3-neumaticos.vercel.app/cav-logo.png" alt="GP3 · CAV"></a>
   <div class="social"><a href="https://www.instagram.com/gp3.sports.latam/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2c2.72 0 3.06.01 4.12.06 1.07.05 1.79.22 2.43.47.66.26 1.22.6 1.77 1.15.55.55.89 1.11 1.15 1.77.25.64.42 1.36.47 2.43.05 1.06.06 1.4.06 4.12s-.01 3.06-.06 4.12c-.05 1.07-.22 1.79-.47 2.43a4.9 4.9 0 01-1.15 1.77 4.9 4.9 0 01-1.77 1.15c-.64.25-1.36.42-2.43.47-1.06.05-1.4.06-4.12.06s-3.06-.01-4.12-.06c-1.07-.05-1.79-.22-2.43-.47a4.9 4.9 0 01-1.77-1.15 4.9 4.9 0 01-1.15-1.77c-.25-.64-.42-1.36-.47-2.43C2.01 15.06 2 14.72 2 12s.01-3.06.06-4.12c.05-1.07.22-1.79.47-2.43a4.9 4.9 0 011.15-1.77A4.9 4.9 0 015.45 2.53c.64-.25 1.36-.42 2.43-.47C8.94 2.01 9.28 2 12 2m0 5a5 5 0 100 10 5 5 0 000-10m0 1.8a3.2 3.2 0 110 6.4 3.2 3.2 0 010-6.4m5.25-3.15a1.15 1.15 0 100 2.3 1.15 1.15 0 000-2.3"/></svg></a><a href="https://www.facebook.com/Categoria300/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5H17V3.6c-.29-.04-1.27-.13-2.4-.13-2.38 0-4 1.45-4 4.12v2.28H8v3.1h2.6V21z"/></svg></a><a href="https://www.youtube.com/@gp3sportstv860" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.5a3 3 0 00-2.1-2.1C19 5 12 5 12 5s-7 0-8.9.4A3 3 0 001 7.5 31 31 0 00.9 12 31 31 0 001 16.5a3 3 0 002.1 2.1C5 19 12 19 12 19s7 0 8.9-.4a3 3 0 002.1-2.1 31 31 0 00.1-4.5 31 31 0 00-.1-4.5M10 15.5v-7l6 3.5z"/></svg></a><a href="https://www.tiktok.com/@gp3.sports" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 5.8a4.3 4.3 0 01-2.6-3.8h-3v12.9a2.6 2.6 0 11-2.6-2.6c.27 0 .53.04.78.12V9.3a5.7 5.7 0 105 5.66V9.2a7.3 7.3 0 004.3 1.4V7.5a4.3 4.3 0 01-1.88-1.7"/></svg></a><a href="https://www.linkedin.com/company/gp3-sport-latam" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.9 8.4H3.6V21h3.3zM5.25 3a1.9 1.9 0 100 3.8 1.9 1.9 0 000-3.8M20.4 21v-6.9c0-3.7-2-5.4-4.6-5.4a4 4 0 00-3.6 2V8.4H9v12.6h3.3v-6.7c0-1.75.33-3.44 2.5-3.44 2.14 0 2.17 2 2.17 3.55V21z"/></svg></a></div>
   <div class="fmeta">gp3sports.lat/cav · Campeonato Argentino de Velocidad<br><a href="mailto:inscripcion@gp3chile.cl" style="color:inherit;text-decoration:underline">inscripcion@gp3chile.cl</a> · <a href="https://wa.me/56952116037" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">+56 9 5211 6037</a></div>
-  <div class="disc">GP3 Argentina · Temporada 2026</div>
+  <div class="disc">GP3 Argentina · Temporada 2027</div>
 </div><div style="margin-top:8px;font-size:12px;opacity:.75">GP3 Sports es una marca de KODELAT GROUP SpA · Sitio diseñado y desarrollado por KODELAT GROUP SpA</div></footer>
 
 <script>
@@ -722,5 +766,6 @@ window.gErr=function(img){var n=+(img.dataset.r||0);if(n<5){img.dataset.r=n+1;se
 </script>
 <a id="wa" href="https://wa.me/56952116037?text=Hola%21%20Quiero%20info%20del%20Campeonato%20Argentino%20de%20Velocidad." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.86 1.21 3.06c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35z"/><path d="M12.04 2C6.6 2 2.18 6.42 2.18 11.86c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.8 9.8 0 0 0 4.69 1.2h.01c5.43 0 9.85-4.42 9.85-9.86A9.79 9.79 0 0 0 19 4.9 9.79 9.79 0 0 0 12.04 2zm0 17.96h-.01a8.2 8.2 0 0 1-4.17-1.14l-.3-.18-3.1.81.83-3.02-.2-.31a8.13 8.13 0 0 1-1.25-4.34c0-4.52 3.68-8.2 8.2-8.2a8.15 8.15 0 0 1 8.19 8.21c0 4.52-3.68 8.17-8.19 8.17z"/></svg></a>
 <script src="cav-temporada27.js"></script>
+<script src="cav-ranking27.js"></script>
 </body>
 </html>
