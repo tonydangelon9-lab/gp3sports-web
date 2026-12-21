@@ -58,8 +58,8 @@
     tabs.className = 'tabs';
     tabs.id = 'calTabs';
     tabs.innerHTML =
-      '<button type="button" aria-pressed="true" class="tab active" data-s="2026">Temporada 2026</button>' +
-      '<button type="button" aria-pressed="false" class="tab" data-s="2027">Temporada 2027</button>';
+      '<button type="button" aria-pressed="false" class="tab" data-s="2027">Temporada 2027</button>' +
+      '<button type="button" aria-pressed="true" class="tab active" data-s="2026">Temporada 2026</button>';
     head.insertAdjacentElement('afterend', tabs);
 
     tabs.addEventListener('click', function (e) {
@@ -83,6 +83,8 @@
         p.innerHTML = p26;
       }
     });
+    // Desde el 21-12-2026 el calendario abre en la temporada 2027 (pedido de Antonio: «2027 en todos lados»).
+    tabs.querySelector('[data-s="2027"]').click();
     return true;
   }
 
