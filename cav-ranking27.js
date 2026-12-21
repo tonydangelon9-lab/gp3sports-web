@@ -93,7 +93,7 @@
       }
       body27.innerHTML = '<div class="rkscroll"><table class="rktable pf"><thead><tr><th>Pos</th><th>N°</th><th>Piloto</th>' + hf +
         '<th style="text-align:right">Total</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
-        '<p class="rknote">Puntos por fecha = Super Pole + Carrera. Fuente: resultados oficiales de la CAMOD.</p>';
+        '<p class="rknote">Fuente: resultados oficiales de la CAMOD.</p>';
     }
 
     CATS27.forEach(function (c, i) {
