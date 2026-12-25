@@ -11,6 +11,7 @@
    La más nueva va primero. No borrar entradas manualmente salvo error.
    ============================================================ */
 window.GP3NEWS = [
+ { fecha:"2026-12-25", tag:"Instagram", title:"FELIZ NAVIDAD 🏁", text:"FELIZ NAVIDAD 🏁 A todos los pilotos del CAV y del CCV, a sus equipos y a sus familias: gracias por ser parte de esta temporada 2026.  Felices fiestas les desea la familia GP3 Spor", imagen:"NOTICIAS-IG/DhWxHNjGgmh.jpg", ig:"DhWxHNjGgmh" },
  { fecha:"2026-12-22", tag:"Instagram", title:"Así se vivió San Juan. 🏁", text:"Así se vivió San Juan. 🏁 Fecha 5 del Campeonato Argentino de Velocidad 2026, del 4 al 6 de septiembre en San Juan Villicum. ¿Estuviste ahí? Cuéntanos en los comentarios. #CAV #GP3", imagen:"NOTICIAS-IG/DhQc83oDpoG.jpg", ig:"DhQc83oDpoG" },
  { fecha:"2026-12-22", tag:"Instagram", title:"¡Feliz cumpleaños, José Ignacio Sartor! 🎂🏁 Hoy celebramos al piloto número 69 de GP3 A…", text:"¡Feliz cumpleaños, José Ignacio Sartor! 🎂🏁 Hoy celebramos al piloto número 69 de GP3 Amateur. Toda la familia del Campeonato Argentino de Velocidad te desea un gran día y muchas ", imagen:"NOTICIAS-IG/DhQVIWIjsKr.jpg", ig:"DhQVIWIjsKr" },
  { fecha:"2026-12-22", tag:"Instagram", title:"¡Feliz cumpleaños, Sebastián Pablo! 🎂🏁 Hoy celebramos al piloto número 22 de SBK Promo…", text:"¡Feliz cumpleaños, Sebastián Pablo! 🎂🏁 Hoy celebramos al piloto número 22 de SBK Promocional. Toda la familia del Campeonato Argentino de Velocidad te desea un gran día y muchas ", imagen:"NOTICIAS-IG/DhQAiGxGkZ8.jpg", ig:"DhQAiGxGkZ8" },
