@@ -1,15 +1,16 @@
 /* GP3 CAV · pestaña "Temporada 2027" en la sección Calendario.
-   Aditivo: no modifica CAL ni el calendario 2026; solo agrega dos pestañas y el calendario 2027 (provisorio). */
+   Aditivo: no modifica CAL ni el calendario 2026; solo agrega dos pestañas y el calendario 2027.
+   28-12-2026: Antonio confirmó San Juan y Termas (conf: true). Buenos Aires sigue provisorio. */
 (function () {
   'use strict';
   var CAL27 = [
     { n: 1, f: '19 – 21 Marzo', l: 'Buenos Aires', p: 'Autódromo Oscar y Juan Gálvez · Buenos Aires, Argentina' },
-    { n: 2, f: '14 – 16 Mayo', l: 'San Juan', p: 'Autódromo El Villicum · San Juan, Argentina' },
-    { n: 3, f: '25 – 27 Junio', l: 'Termas de Río Hondo', p: 'Autódromo Termas de Río Hondo · Santiago del Estero, Argentina' },
+    { n: 2, f: '14 – 16 Mayo', l: 'San Juan', p: 'Autódromo El Villicum · San Juan, Argentina', conf: true },
+    { n: 3, f: '25 – 27 Junio', l: 'Termas de Río Hondo', p: 'Autódromo Termas de Río Hondo · Santiago del Estero, Argentina', conf: true },
     { n: 4, f: '20 – 22 Agosto', l: 'Buenos Aires', p: 'Autódromo Oscar y Juan Gálvez · Buenos Aires, Argentina' },
-    { n: 5, f: '17 – 19 Septiembre', l: 'Termas de Río Hondo', p: 'Autódromo Termas de Río Hondo · Santiago del Estero, Argentina' },
-    { n: 6, f: '22 – 24 Octubre', l: 'San Juan', p: 'Autódromo El Villicum · San Juan, Argentina' },
-    { n: 7, f: '12 – 14 Noviembre', l: 'San Juan', p: 'Autódromo El Villicum · San Juan, Argentina' },
+    { n: 5, f: '17 – 19 Septiembre', l: 'Termas de Río Hondo', p: 'Autódromo Termas de Río Hondo · Santiago del Estero, Argentina', conf: true },
+    { n: 6, f: '22 – 24 Octubre', l: 'San Juan', p: 'Autódromo El Villicum · San Juan, Argentina', conf: true },
+    { n: 7, f: '12 – 14 Noviembre', l: 'San Juan', p: 'Autódromo El Villicum · San Juan, Argentina', conf: true },
     { n: 8, f: '10 – 12 Diciembre', l: 'Buenos Aires', p: 'Autódromo Oscar y Juan Gálvez · Buenos Aires, Argentina', final: true }
   ];
 
@@ -36,6 +37,7 @@
     var st = document.createElement('style');
     st.textContent =
       '.calc .estado.prov{background:rgba(255,200,60,.16);color:#ffc83c}' +
+      '.calc .estado.conf{background:rgba(34,197,94,.16);color:var(--green)}' +
       '.calc.final{border-left-color:#ffc83c}.calc.final .rnd{color:#ffc83c}' +
       '.cal[hidden]{display:none}';
     document.head.appendChild(st);
@@ -46,7 +48,8 @@
     grid27.hidden = true;
     grid27.innerHTML = CAL27.map(function (c) {
       return '<div class="calc' + (c.final ? ' final' : '') + '">' +
-        '<span class="estado prov">' + (c.final ? 'Gran Final · Provisorio' : 'Provisorio') + '</span>' +
+        (c.conf ? '<span class="estado conf">Confirmada</span>' :
+        '<span class="estado prov">' + (c.final ? 'Gran Final · Provisorio' : 'Provisorio') + '</span>') +
         '<div class="rnd">Fecha ' + c.n + '</div>' +
         '<div class="fecha">' + esc(c.f) + '</div>' +
         '<div class="lugar">' + esc(c.l) + '</div>' +
@@ -77,7 +80,7 @@
       grid27.hidden = !es27;
       if (es27) {
         k.textContent = 'Temporada 2027';
-        p.textContent = 'Ocho fechas del Campeonato Argentino de Velocidad 2027. Calendario provisorio.';
+        p.textContent = 'Ocho fechas del Campeonato Argentino de Velocidad 2027. Las de San Juan y Termas de Río Hondo están confirmadas; las de Buenos Aires, provisorias.';
       } else {
         k.innerHTML = k26;
         p.innerHTML = p26;
