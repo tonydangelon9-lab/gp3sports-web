@@ -80,7 +80,7 @@
       grid27.hidden = !es27;
       if (es27) {
         k.textContent = 'Temporada 2027';
-        p.textContent = 'Ocho fechas del Campeonato Argentino de Velocidad 2027. San Juan y Termas de Río Hondo confirmadas; Buenos Aires, provisorio.';
+        p.textContent = 'Ocho fechas del Campeonato Argentino de Velocidad 2027. Las de San Juan y Termas de Río Hondo están confirmadas; las de Buenos Aires, provisorias.';
       } else {
         k.innerHTML = k26;
         p.innerHTML = p26;
