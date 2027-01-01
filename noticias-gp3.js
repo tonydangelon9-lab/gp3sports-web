@@ -11,6 +11,7 @@
    La más nueva va primero. No borrar entradas manualmente salvo error.
    ============================================================ */
 window.GP3NEWS = [
+ { fecha:"2027-01-01", tag:"Instagram", title:"Otro año termina y seguimos aquí, con las ganas intactas. En 2027 vamos a recuperar el l…", text:"Otro año termina y seguimos aquí, con las ganas intactas. En 2027 vamos a recuperar el lugar que el Campeonato Argentino de Velocidad se merece, y vamos a ser el mejor de Latinoamé", imagen:"NOTICIAS-IG/Dho0NqIS8gC.jpg", ig:"Dho0NqIS8gC" },
  { fecha:"2027-01-01", tag:"Instagram", title:"FELIZ AÑO NUEVO 🏁", text:"FELIZ AÑO NUEVO 🏁 A todos los pilotos del CAV y del CCV, a sus equipos, a sus familias y al público que nos acompañó: gracias por este año. Que 2027 llegue con salud y muchas gana", imagen:"NOTICIAS-IG/DhoyrAhGqee.jpg", ig:"DhoyrAhGqee" },
  { fecha:"2026-12-30", tag:"Instagram", title:"Campeona de Chile. 🇨🇱🏆", text:"Campeona de Chile. 🇨🇱🏆 Valentina González (#31) ganó el Campeonato Chileno de Velocidad 2026 en GP3 Promocional, con 89 puntos. En la fecha 5, en Termas de Río Hondo, pasó al pr", imagen:"NOTICIAS-IG/DhlsfqQjaIq.jpg", ig:"DhlsfqQjaIq" },
  { fecha:"2026-12-28", tag:"Instagram", title:"Cuando se apaga el semáforo, todo cambia. 🏁 Así se larga en el CAV. ¿Con qué piloto te …", text:"Cuando se apaga el semáforo, todo cambia. 🏁 Así se larga en el CAV. ¿Con qué piloto te quedas? #CAV #GP3Sports #Motociclismo #Largada", imagen:"NOTICIAS-IG/DhghzalNn84.jpg", ig:"DhghzalNn84" },
